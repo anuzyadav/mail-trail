@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<!-- Developed by Anuz Yadav, https://www.instagram.com/anuzz_yadu -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<title>Mail Trail: who really sent that email?</title>
+<meta name="description" content="Paste email headers to see the route a message took and whether its sender is real.">
+<meta name="author" content="Anuz Yadav">
+<meta property="og:title" content="Mail Trail: who really sent that email?">
+<meta property="og:image" content="https://anuzyadav.github.io/mail-trail/preview.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M2 7h28v19H2z' fill='%23fff' stroke='%231d3f94' stroke-width='3'/%3E%3Cpath d='M2 8l14 10L30 8' fill='none' stroke='%23cf2436' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Mail Trail</h1>
+  <p>Every email carries a record of its journey. Paste it here to see who really sent it. Nothing you paste leaves this page.</p>
+</header>
+<main>
+  <section id="envelope" aria-live="polite">
+    <div id="address"></div>
+    <div id="stamps"></div>
+  </section>
+  <ul id="findings"></ul>
+  <h2 id="route-title">The journey</h2>
+  <ol id="route"></ol>
+  <form id="form">
+    <label for="raw">Email headers</label>
+    <p id="tries">Try one:</p>
+    <textarea id="raw" rows="11" spellcheck="false" autocomplete="off"></textarea>
+    <details>
+      <summary>Where do I find the headers?</summary>
+      <p>In Gmail on a computer, open the message, choose the three dots and then "Show original". In Outlook on the web, choose the three dots, "View" and then "View message source". Copy everything above the message itself.</p>
+    </details>
+  </form>
+</main>
+<footer><p>Developed by <a href="https://www.instagram.com/anuzz_yadu/" rel="noopener">Anuz Yadav</a></p></footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
